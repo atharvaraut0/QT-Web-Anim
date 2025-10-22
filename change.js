@@ -1,4 +1,4 @@
-console.log('Hello');
+//console.log('Hello');
 
 //Set Array////////////////////////////
 
@@ -13,7 +13,7 @@ images[2] = "./Assets/img/test/Tabloid - 12.png";
 
 // Assign First Image /////////////////////////////
 
-let currentImg = 2;
+let currentImg = 0;
 img.src = images[currentImg]; 
 
 

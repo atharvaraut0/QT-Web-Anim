@@ -29,6 +29,9 @@
   /************** End CSS Reset **************/
 
 
+  #main-container {
+    background-color: black;
+  }
   
   #img-container {
     display: flex;
